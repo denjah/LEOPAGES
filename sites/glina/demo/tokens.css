@@ -1,0 +1,109 @@
+/* ГЛИНА · Токены пяти страниц
+ * Для локального просмотра шрифты лежат в fonts/ рядом с этим файлом.
+ * Сначала подключите tokens.css, затем components.css и стили страницы.
+ */
+@font-face{font-family:Onest;src:url(fonts/Onest-Cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0400-052F,U+2116}
+@font-face{font-family:Onest;src:url(fonts/Onest-Latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Cormorant;src:url(fonts/CormorantGaramond-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Cormorant;src:url(fonts/CormorantGaramond-MediumItalic.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:Unbounded;src:url(fonts/Unbounded-Cyrillic.woff2) format("woff2");font-weight:200 900;font-display:swap;unicode-range:U+0400-052F,U+2116}
+@font-face{font-family:Unbounded;src:url(fonts/Unbounded-Latin.woff2) format("woff2");font-weight:200 900;font-display:swap}
+
+:root {
+  /* Студия · главная и форма записи */
+  --gl-studio-paper: #f9f3e8;
+  --gl-studio-ink: #26180f;
+  --gl-studio-ivory: #fff8e9;
+  --gl-studio-rust: #99442e;
+  --gl-studio-sand: #f5d6a4;
+  --gl-studio-coal: #201d1b;
+  --gl-studio-umber: #231912;
+  --gl-studio-on-ivory: #21150e;
+  --gl-studio-muted: #61534a;
+  --gl-studio-line: #34251442;
+  --gl-studio-line-light: #fff8e95e;
+  --gl-studio-line-inverse: #fff8e97a;
+  --gl-studio-booking: #201712;
+  --gl-studio-label: #eaded3;
+  --gl-studio-error-line: #ff9e7c;
+  --gl-studio-error: #ffad90;
+  --gl-studio-hint: #d8cabf;
+  --gl-studio-viewer: #191715;
+  --gl-studio-hover: #a3452c;
+
+  /* Коллекции · выставка учеников */
+  --gl-gallery-blue: #163eab;
+  --gl-gallery-rose: #efe9e6;
+  --gl-gallery-line: #163eab66;
+  --gl-gallery-hover: #0b297f;
+
+  /* Авторская серия · кружки */
+  --gl-mugs-coal: #191916;
+  --gl-mugs-bone: #f6efdb;
+  --gl-mugs-lime: #daed79;
+  --gl-mugs-muted: #d2cebd;
+  --gl-mugs-line: #f6efdb88;
+
+  /* Муфельная печь · температура и цикл обжига */
+  --gl-kiln-ink: #191a1c;
+  --gl-kiln-paper: #f7f2e9;
+  --gl-kiln-amber: #ffaf58;
+  --gl-kiln-ochre: #95480f;
+  --gl-kiln-muted: #52504d;
+  --gl-kiln-chart: #e2dcd3;
+  --gl-kiln-caption: #b4b1ac;
+  --gl-kiln-note: #cbc8c2;
+  --gl-kiln-line: #191a1c4d;
+
+  /* История · фотоархив */
+  --gl-history-paper: #f5efe4;
+  --gl-history-ink: #25211d;
+  --gl-history-clay: #9c3d28;
+  --gl-history-peach: #efc59c;
+  --gl-history-line: #25211d45;
+  --gl-history-muted: #695f56;
+
+  /* Типографика */
+  --gl-font-body: Onest, Arial, sans-serif;
+  --gl-font-display: Cormorant, "Times New Roman", serif;
+  --gl-font-accent: Unbounded, Onest, sans-serif;
+  --gl-text-body: 16px/1.5 var(--gl-font-body);
+  --gl-text-link: clamp(16px, 1.18vw, 22px);
+  --gl-text-button: clamp(17px, 1.2vw, 22px);
+  --gl-text-eyebrow: clamp(12px, .97vw, 18px);
+  --gl-tracking-control: -.015em;
+
+  /* Интервалы · базовый шаг 4 px */
+  --gl-space-4: 4px;
+  --gl-space-8: 8px;
+  --gl-space-12: 12px;
+  --gl-space-16: 16px;
+  --gl-space-20: 20px;
+  --gl-space-24: 24px;
+  --gl-space-32: 32px;
+  --gl-space-40: 40px;
+  --gl-space-48: 48px;
+  --gl-space-64: 64px;
+  --gl-space-72: 72px;
+  --gl-space-96: 96px;
+
+  /* Сетка и поля */
+  --gl-edge-wide: max(4.44vw, calc((100vw - 1610px) / 2));
+  --gl-edge-editorial: max(5vw, calc((100vw - 1728px) / 2));
+  --gl-edge-mobile: 5.25vw;
+  --gl-header-height: clamp(84px, 7.57vw, 142px);
+
+  /* Интерфейс · размеры и состояния */
+  --gl-control-sm: 44px;
+  --gl-control-md: 56px;
+  --gl-control-lg: 64px;
+  --gl-control-round: 48px;
+  --gl-radius-pill: 99px;
+  --gl-radius-circle: 50%;
+  --gl-icon-size: 24px;
+  --gl-icon-stroke: 1.35;
+  --gl-rule: 1px;
+  --gl-focus-width: 2px;
+  --gl-focus-offset: 5px;
+  --gl-transition: .22s;
+}

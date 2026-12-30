@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ru" data-page="studio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#21170f">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <meta name="description" content="Демо мастерской. Проведите день за гончарным кругом, рассмотрите работы учеников и загляните в печь.">
+  <meta property="og:title" content="Глина · Мастерская керамики">
+  <meta property="og:description" content="Демо мастерской. Проведите день за гончарным кругом, рассмотрите работы учеников и загляните в печь.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Глина">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://denjah.github.io/LEOPAGES/sites/glina/demo/">
+  <meta property="og:image" content="https://denjah.github.io/LEOPAGES/sites/glina/demo/img/share/index.jpg">
+  <meta property="og:image:alt" content="Мастерица за гончарным кругом">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1672">
+  <meta property="og:image:height" content="941">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Глина · Мастерская керамики">
+  <meta name="twitter:description" content="Демо мастерской. Проведите день за гончарным кругом, рассмотрите работы учеников и загляните в печь.">
+  <meta name="twitter:image" content="https://denjah.github.io/LEOPAGES/sites/glina/demo/img/share/index.jpg">
+  <meta name="twitter:image:alt" content="Мастерица за гончарным кругом">
+  <title>Глина · Первое занятие за гончарным кругом</title>
+  <link rel="icon" href="img/icons/04-bowl.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/CormorantGaramond-Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="components.js"></script>
+  <script defer src="page.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="out" viewBox="0 0 24 24"><path d="M4.5 19.5 19 5M4.5 5H19v14.5"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M12 4l8 8-8 8"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+  <symbol id="hamburger" viewBox="0 0 30 24"><path d="M1 8h28M1 16h28"/></symbol>
+</svg>
+<a href="#lesson" class="skip">Перейти к описанию занятия</a>
+<main>
+  <section class="hero" id="top" aria-label="Глина. Мастерская керамики">
+    <div class="hero-photos" aria-hidden="true">
+      <img class="active" width="1672" height="941" src="img/day/01-wheel.webp" alt="" fetchpriority="high">
+      <img src="img/day/04-studio.webp" alt="" fetchpriority="low">
+      <img src="img/night/06-trimming.webp" alt="" fetchpriority="low">
+    </div>
+    <header>
+      <a class="brand" href="#top" aria-label="Глина, в начало"><img src="img/icons/04-bowl.svg" alt="">глина</a>
+      <nav class="desktop-nav" aria-label="Основное меню">
+        <a href="#lesson">Занятие</a><a href="#workshop">Мастерская</a><a href="history.html">История</a><a href="#questions">Вопросы</a>
+      </nav>
+      <a class="pill top-cta pill--studio" href="#booking">Записаться <svg aria-hidden="true"><use href="#out"/></svg></a>
+      <button class="menu-open" aria-label="Открыть меню" aria-haspopup="dialog" aria-controls="menu"><svg aria-hidden="true"><use href="#hamburger"/></svg></button>
+    </header>
+    <div class="hero-copy">
+      <p class="label">Гончарный круг для новичков</p>
+      <h1>Руки помнят <em>форму.</em></h1>
+      <p class="lead">За два часа в мастерской вы сделаете свою первую чашу на гончарном круге.</p>
+      <a class="pill light pill--studio" href="#booking">Хочу попробовать <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+    <div class="carousel" role="group" aria-label="Фотографии мастерской">
+      <div class="counter"><span id="current">01</span><div class="meter"></div>03</div>
+      <p id="slide-title" class="sr" aria-live="polite">Гончарный круг, кадр 1 из 3</p>
+      <div class="arrows">
+        <button class="round prev" data-step="-1" aria-label="Предыдущий кадр"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button class="round" data-step="1" aria-label="Следующий кадр"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="lesson split wrap" id="lesson">
+    <div class="collage">
+      <img class="portrait" src="img/day/03-portrait.webp" alt="Мастерица у гончарного круга" loading="lazy">
+      <img class="studio" src="img/day/04-studio.webp" alt="Рабочие столы и полки с керамикой в мастерской" loading="lazy">
+    </div>
+    <div class="copy">
+      <p class="label">Знакомство с глиной</p>
+      <h2>Первое <em>занятие</em></h2>
+      <p>Сначала научимся держать глину в центре круга. Потом поднимем стенки чаши и решим, какой оставить край — тонкий или округлый.</p>
+      <ul class="facts">
+        <li><img src="img/icons/08-wheel.svg" alt=""><span>2 часа</span></li>
+        <li><img src="img/icons/07-hand.svg" alt=""><span>Для начинающих</span></li>
+        <li><img src="img/icons/11-apron.svg" alt=""><span>Материалы в студии</span></li>
+      </ul>
+      <a class="pill dark pill--studio" href="#booking">Записаться <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+  </section>
+
+  <div class="photo-pair lesson-pair" role="group" aria-label="Инструменты и первое занятие">
+    <button class="photo" aria-haspopup="dialog" aria-label="Увеличить фото инструментов">
+      <img src="img/day/09-tools.webp" width="1536" height="1024" alt="Инструменты гончара" loading="lazy">
+    </button>
+    <button class="photo" aria-haspopup="dialog" aria-label="Увеличить снимок первого занятия">
+      <picture>
+        <source media="(max-width:760px)" srcset="img/day/10-class.webp" width="1536" height="1024">
+        <img src="img/portraits/01-class.webp" width="1086" height="1448" alt="Первое занятие за гончарным кругом" loading="lazy">
+      </picture>
+    </button>
+  </div>
+
+  <figure class="interlude"><img src="img/day/02-hands.webp" alt="Влажная глина между ладонями мастера" loading="lazy"></figure>
+
+  <section class="collection" id="collection-one" aria-labelledby="first-set">
+    <span class="anchor" id="forms" aria-hidden="true"></span>
+    <div class="wrap">
+      <div class="collection-head">
+        <h2 id="first-set">Формы <em>учеников</em></h2>
+        <a href="#collection-two" class="collection-page" aria-label="Перейти ко второй части коллекции">01 / 02 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <ol class="shelf" data-first="0"></ol>
+    </div>
+  </section>
+
+  <figure class="interlude">
+    <picture>
+      <source media="(max-width:760px)" srcset="img/portraits/01-class.webp">
+      <img src="img/day/10-class.webp" alt="Мастер помогает ученику на первом занятии за кругом" loading="lazy">
+    </picture>
+  </figure>
+
+  <section class="process split wrap" id="workshop">
+    <div class="copy">
+      <p class="label">В мастерской</p>
+      <h2>От глины <em>до обжига</em></h2>
+      <ol class="steps">
+        <li>
+          <img src="img/icons/08-wheel.svg" alt="">
+          <div><h3>За кругом</h3><p>Задайте ширину дна, вытяните стенки и мягко скруглите край чаши.</p></div>
+        </li>
+        <li>
+          <img src="img/icons/09-brush.svg" alt="">
+          <div><h3>Роспись</h3><p>Попробуйте несколько мазков на пробнике. Перенесите на чашу рисунок или оставьте следы рук.</p></div>
+        </li>
+        <li>
+          <img src="img/icons/10-kiln.svg" alt="">
+          <div><h3>Сушка и обжиг</h3><p>Мастер просушит чашу и поставит её в печь. От жара глина станет прочной керамикой.</p></div>
+        </li>
+      </ol>
+    </div>
+    <img class="panel-photo" src="img/day/07-paint.webp" alt="Роспись керамики кобальтовой краской" loading="lazy">
+  </section>
+
+  <div class="photo-pair process-pair" role="group" aria-label="После обжига">
+    <button class="photo" aria-haspopup="dialog" aria-label="Увеличить фото печи">
+      <img src="img/day/05-kiln.webp" width="1122" height="1402" alt="У открытой печи" loading="lazy">
+    </button>
+    <button class="photo" aria-haspopup="dialog" aria-label="Увеличить фото готовых изделий">
+      <img src="img/day/06-still.webp" width="1122" height="1402" alt="Готовая посуда в мастерской" loading="lazy">
+    </button>
+  </div>
+
+  <figure class="interlude"><img src="img/night/03-spiral.webp" alt="Спираль на глине в вечернем свете" loading="lazy"></figure>
+
+  <section id="evening" class="evening">
+    <h2>Вечер <em>в мастерской</em></h2>
+    <div class="photo-pair evening-top">
+      <button class="photo" aria-haspopup="dialog" aria-label="Увеличить снимок мастерицы за кругом">
+        <img src="img/night/01-wheel.webp" width="1672" height="941" alt="Вечер за гончарным кругом" loading="lazy">
+      </button>
+      <button class="photo" aria-haspopup="dialog" aria-label="Увеличить снимок обработки дна чаши">
+        <img src="img/night/06-trimming.webp" width="1122" height="1402" alt="Обработка дна чаши" loading="lazy">
+      </button>
+    </div>
+    <div class="photo-pair evening-bottom">
+      <button class="photo" aria-haspopup="dialog" aria-label="Увеличить снимок участниц занятия">
+        <img src="img/night/07-together.webp" width="1536" height="1024" alt="Первая чаша" loading="lazy">
+      </button>
+      <button class="photo" aria-haspopup="dialog" aria-label="Увеличить снимок мастерской вечером">
+        <img src="img/night/04-shelves.webp" width="1672" height="941" alt="Мастерская после занятия" loading="lazy">
+      </button>
+    </div>
+  </section>
+
+  <section class="collection" id="collection-two" aria-labelledby="second-set">
+    <span class="anchor" id="forms-2" aria-hidden="true"></span>
+    <div class="wrap">
+      <div class="collection-head">
+        <h2 id="second-set">Формы <em>учеников</em></h2>
+        <a href="#collection-one" class="collection-page back" aria-label="Вернуться к первой части коллекции">02 / 02 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <ol class="shelf" data-first="8" start="9"></ol>
+      <a class="pill portfolio pill--studio" href="portfolio.html">Формы опытных учеников <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+  </section>
+
+  <figure class="interlude">
+    <picture>
+      <source media="(max-width:760px)" srcset="img/portraits/02-vessels.webp">
+      <img src="img/night/09-vessels.webp" alt="Готовая керамика в вечерней мастерской" loading="lazy">
+    </picture>
+  </figure>
+
+  <section class="firing dark-panel" id="firing">
+    <div class="split wrap">
+      <div class="copy">
+        <p class="label">Второй визит</p>
+        <h2>После <em>обжига</em></h2>
+        <p>Чаша останется у нас, пока не высохнет. Затем мы обожжём её в печи.</p>
+        <p>Когда чаша остынет, напишем вам и договоримся, когда её забрать.</p>
+        <a href="kiln.html" class="pill pill--studio">Наша муфельная печь <svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+      <img class="panel-photo" src="img/night/08-kiln.webp" alt="Печь в мастерской вечером" loading="lazy">
+    </div>
+  </section>
+
+  <div class="firing-pair">
+    <div class="photo-pair" role="group" aria-label="Готовая керамика">
+      <button class="photo" aria-haspopup="dialog" aria-label="Увеличить фото чайной посуды">
+        <img src="img/night/05-tea.webp" width="1536" height="1024" alt="Чайная посуда с кобальтовой росписью" loading="lazy">
+      </button>
+      <button class="photo" aria-haspopup="dialog" aria-label="Увеличить снимок керамических сосудов">
+        <picture>
+          <source media="(max-width:760px)" srcset="img/night/09-vessels.webp" width="1672" height="941">
+          <img src="img/portraits/02-vessels.webp" width="1086" height="1448" alt="Сосуды и их тени" loading="lazy">
+        </picture>
+      </button>
+    </div>
+  </div>
+
+  <section class="questions wrap" id="questions">
+    <div>
+      <p class="label">Перед визитом</p>
+      <h2>Вопросы</h2>
+    </div>
+    <div class="accordion">
+      <details>
+        <summary>А если я ни разу не лепил?</summary>
+        <p>Начнём с простого движения. Мастер покажет, куда поставить локти и как держать ладони. Если форма собьётся, вместе вернём глину в центр.</p>
+      </details>
+      <details>
+        <summary>Что взять с собой?</summary>
+        <p>Наденьте удобную одежду с короткими рукавами. Длинные волосы лучше собрать. Глина, инструменты и фартук будут в мастерской.</p>
+      </details>
+      <details>
+        <summary>Можно ли забрать чашу сразу?</summary>
+        <p>Свежая глина слишком мягкая для перевозки. Чашу оставим сушиться, затем обожжём. Когда она будет готова, мастер согласует с вами время выдачи.</p>
+      </details>
+      <details>
+        <summary>Как выбрать время занятия?</summary>
+        <p>Время можно согласовать с мастером после заявки. В этом демо форма только проверяет поля и не бронирует занятие.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="booking dark-panel" id="booking">
+    <div class="split wrap">
+      <img class="panel-photo" src="img/night/02-portrait.webp" alt="Портрет мастерицы в вечерней мастерской" loading="lazy">
+      <div class="copy">
+        <p class="label">За гончарным кругом</p>
+        <h2>Записаться <em>на занятие</em></h2>
+        <form id="request" autocomplete="off" novalidate>
+          <div class="field">
+            <label for="visitor">Имя</label>
+            <input id="visitor" type="text" required maxlength="60" autocomplete="off" aria-describedby="visitor-error">
+            <p class="error" id="visitor-error"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон или Telegram</label>
+            <input id="phone" type="text" required maxlength="48" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="phone-error">
+            <p class="error" id="phone-error"></p>
+          </div>
+          <p class="hint">Демо-форма. Введите вымышленные данные. Форма ничего не отправляет и не бронирует занятие.</p>
+          <button type="submit" class="pill light pill--studio" disabled>Оставить заявку <svg aria-hidden="true"><use href="#out"/></svg></button>
+          <p id="result" role="status"></p>
+        </form>
+      </div>
+    </div>
+    <footer class="wrap">
+      <a class="brand" href="#top" aria-label="Глина, в начало"><img src="img/icons/04-bowl.svg" alt="">глина</a>
+      <small>Демонстрационный проект. Мастерская вымышленная. Люди и изделия на снимках созданы с помощью ИИ.</small>
+      <a class="up" href="#top">Наверх <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </footer>
+  </section>
+</main>
+<dialog id="menu" aria-label="Меню мастерской">
+  <div class="menu-top">
+    <a class="brand" href="#top" aria-label="Глина, в начало"><img src="img/icons/04-bowl.svg" alt="">глина</a>
+    <button class="menu-close" aria-label="Закрыть меню" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button>
+  </div>
+  <nav aria-label="Разделы сайта">
+    <a href="#lesson">Занятие</a><a href="#collection-one">Формы учеников</a><a href="#workshop">Мастерская</a>
+    <a href="history.html">История ↗</a><a href="#evening">Вечер в мастерской</a><a href="#firing">После обжига</a>
+    <a href="kiln.html">Муфельная печь ↗</a><a href="#questions">Вопросы</a>
+    <a class="pill light pill--studio" href="#booking">Записаться <svg aria-hidden="true"><use href="#out"/></svg></a>
+  </nav>
+</dialog>
+<dialog id="photo-viewer" aria-label="Фотографии мастерской">
+  <div class="photo-toolbar">
+    <span id="photo-count"></span>
+    <span id="photo-name" aria-live="polite"></span>
+    <a id="photo-file" target="_blank" rel="noopener" aria-label="Открыть файл фотографии" title="Открыть фотографию"><svg aria-hidden="true"><use href="#out"/></svg></a>
+    <button class="round close" aria-label="Закрыть фотографию" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button>
+  </div>
+  <div class="photo-canvas">
+    <button class="round prev" data-step="-1" aria-label="Предыдущая фотография"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    <button class="round" data-step="1" aria-label="Следующая фотография"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+  </div>
+</dialog>
+<dialog id="object" aria-labelledby="object-title">
+  <div class="object-top">
+    <span id="object-count"></span>
+    <button class="round close" aria-label="Закрыть просмотр" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button>
+  </div>
+  <div class="piece" id="object-view"></div>
+  <div class="object-bottom">
+    <button class="round prev" data-step="-1" aria-label="Предыдущее изделие"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    <h3 id="object-title" aria-live="polite"></h3>
+    <button class="round" data-step="1" aria-label="Следующее изделие"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+  </div>
+</dialog>
+</body>
+</html>

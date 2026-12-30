@@ -1,0 +1,207 @@
+/* ГЛИНА · Общие компоненты. Требуется tokens.css. */
+
+/* 01 · Документ и доступность */
+:root {
+  font: var(--gl-text-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box }
+body, p, h1, h2, h3, ul, ol, figure { margin: 0 }
+a, button, input, summary {
+  font: inherit;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+a, button, summary { cursor: pointer }
+a { text-decoration: none }
+button, input { border: 0; background: transparent; padding: 0 }
+button:disabled { opacity: .55 }
+a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible {
+  outline: var(--gl-focus-width) solid var(--gl-focus-color, currentColor);
+  outline-offset: var(--gl-focus-offset);
+}
+.sr, .skip:not(:focus), .symbols {
+  width: 1px;
+  height: 1px;
+  position: absolute;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip:focus {
+  position: fixed;
+  z-index: var(--gl-skip-layer, 5);
+  top: 10px;
+  left: 10px;
+  background: var(--gl-skip-background, var(--gl-studio-ivory));
+  padding: var(--gl-space-12);
+}
+.wrap { margin-inline: var(--edge, var(--gl-edge-wide)) }
+:where([data-page="studio"], [data-page="mugs"], [data-page="history"], [data-page="kiln"]) img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+:where([data-page="studio"], [data-page="history"], [data-page="kiln"]) svg { display: block }
+
+/* 02 · Пиктограммы и направления */
+.icon, :where([data-page="studio"], [data-page="mugs"], [data-page="gallery"]) svg:not(.symbols) {
+  width: var(--gl-icon-size);
+  height: var(--gl-icon-size);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--gl-icon-stroke);
+  flex-shrink: 0;
+}
+.back svg, .prev svg { transform: rotate(180deg) }
+.up svg { transform: rotate(-90deg) }
+.browse svg { transform: rotate(90deg) }
+
+/* 03 · Марка мастерской и навигация */
+.brand, .link, .round, .eyebrow, .viewer-head, .controls {
+  display: flex;
+  align-items: center;
+}
+.brand {
+  font: 500 clamp(43px, 3.78vw, var(--gl-brand-max, 72px))/1 var(--gl-font-display);
+  letter-spacing: -.043em;
+  gap: .16em;
+  padding-bottom: .3em;
+}
+.brand svg, .brand img { width: 1.07em; margin-top: .3em; margin-left: -.07em }
+.brand svg { height: 1.07em }
+.link {
+  gap: 10px;
+  min-height: var(--gl-control-sm);
+  font-size: var(--gl-text-link);
+  letter-spacing: var(--gl-tracking-control);
+}
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: .13em;
+  font-weight: 550;
+  font-size: var(--gl-text-eyebrow);
+  line-height: 1.4;
+}
+
+/* 04 · Кнопка действия и варианты для каждого раздела */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--gl-control-lg);
+  padding: 0 25px 0 27px;
+  gap: 46px;
+  border-radius: var(--gl-radius-pill);
+  font-size: var(--gl-text-button);
+  font-weight: 600;
+  letter-spacing: var(--gl-tracking-control);
+}
+.pill--studio {
+  justify-content: space-between;
+  padding-left: 26px;
+  border: var(--gl-rule) solid currentColor;
+  font-size: 17px;
+  letter-spacing: -.02em;
+}
+.pill.light, .pill.dark { border-color: transparent }
+.pill.light { color: var(--gl-studio-on-ivory); background: var(--gl-studio-ivory) }
+.pill.dark { color: var(--gl-studio-ivory); background: var(--gl-studio-ink) }
+.pill--gallery {
+  display: flex;
+  min-height: 52px;
+  padding: 0 var(--gl-space-20) 0 23px;
+  gap: 30px;
+  font-size: inherit;
+  letter-spacing: -.02em;
+  color: var(--gl-gallery-blue);
+  border: var(--gl-rule) solid var(--gl-gallery-blue);
+}
+.pill--mugs {
+  padding-left: 28px;
+  gap: 44px;
+  font-size: clamp(17px, 1.2vw, 21px);
+  background: var(--gl-mugs-lime);
+  color: var(--gl-mugs-coal);
+}
+.pill--kiln { background: var(--gl-kiln-amber); color: var(--gl-kiln-ink) }
+.pill--history {
+  padding-inline: 26px;
+  gap: 42px;
+  border-radius: var(--gl-control-lg);
+  font-weight: 550;
+  background: var(--gl-history-clay);
+  color: var(--gl-history-paper);
+}
+
+/* 05 · Круглая кнопка и панель просмотра */
+.round {
+  width: var(--gl-control-round);
+  height: var(--gl-control-round);
+  border: var(--gl-rule) solid currentColor;
+  border-radius: var(--gl-radius-circle);
+  justify-content: center;
+}
+dialog {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: 0;
+}
+:where(html:not([data-page="studio"])):has(dialog[open]),
+:where([data-page="studio"]) body:has(dialog[open]) { overflow: hidden }
+.viewer-head, .controls {
+  flex-shrink: 0;
+  width: min(100%, 1080px);
+  gap: 14px;
+  justify-content: space-between;
+}
+:where([data-page="mugs"], [data-page="gallery"]) dialog[open] {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+:where([data-page="mugs"], [data-page="gallery"]) .round { flex-shrink: 0 }
+
+/* 06 · Наведение, движение и компактные варианты */
+@media (hover: hover) {
+  .pill--studio:hover {
+    background: var(--gl-studio-hover);
+    color: white;
+    border-color: transparent;
+  }
+  .pill--history:hover { background: var(--gl-history-ink) }
+  .pill--kiln:hover { background: var(--gl-kiln-paper) }
+  .pill--mugs:hover, :where([data-page="mugs"]) .round:hover {
+    background: var(--gl-mugs-bone);
+    color: var(--gl-mugs-coal);
+  }
+  .pill--gallery:hover, :where([data-page="gallery"]) .round:hover {
+    background: var(--gl-gallery-blue);
+    color: var(--gl-gallery-rose);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pill, .round {
+    transition: background var(--gl-transition), color var(--gl-transition), border-color var(--gl-transition);
+  }
+}
+@media (max-width: 1050px) {
+  .pill--mugs, .pill--kiln {
+    min-height: var(--gl-control-md);
+    padding-inline: 22px;
+    gap: 26px;
+    font-size: 16px;
+  }
+  :where([data-page="kiln"], [data-page="mugs"]) .link { font-size: 15px; gap: 7px }
+}
+@media (max-width: 760px) {
+  .brand { font-size: 38px }
+  :where([data-page="mugs"], [data-page="gallery"]) .round {
+    width: var(--gl-control-sm);
+    height: var(--gl-control-sm);
+  }
+}

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ru" data-page="kiln">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191a1c">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <meta name="description" content="Как устроена камера и как меняется температура. Интерактивная схема мастерской.">
+  <meta property="og:title" content="Муфельная печь · Глина">
+  <meta property="og:description" content="Как устроена камера и как меняется температура. Интерактивная схема мастерской.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Глина">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://denjah.github.io/LEOPAGES/sites/glina/demo/kiln.html">
+  <meta property="og:image" content="https://denjah.github.io/LEOPAGES/sites/glina/demo/img/share/kiln.jpg">
+  <meta property="og:image:alt" content="Муфельная печь в мастерской">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1672">
+  <meta property="og:image:height" content="941">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Муфельная печь · Глина">
+  <meta name="twitter:description" content="Как устроена камера и как меняется температура. Интерактивная схема мастерской.">
+  <meta name="twitter:image" content="https://denjah.github.io/LEOPAGES/sites/glina/demo/img/share/kiln.jpg">
+  <meta name="twitter:image:alt" content="Муфельная печь в мастерской">
+  <title>Муфельная печь · Глина</title>
+  <link rel="icon" href="img/icons/10-kiln.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/CormorantGaramond-Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="kiln.css">
+  <script defer src="kiln.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M4.5 19.5 19 5M4.5 5H19v14.5"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M12 4l8 8-8 8"/></symbol>
+  </svg>
+  <a class="skip" href="#inside">Перейти к устройству печи</a>
+  <main>
+    <section class="cover" aria-labelledby="title">
+      <header class="wrap">
+        <a class="brand" href="index.html" aria-label="Глина, главная"><svg aria-hidden="true" viewBox="0 0 96 96"><path d="M55 35 C64 27 38 27 35 33 C31 41 66 41 76 33 C89 23 34 17 14 29 C0 38 27 44 50 44 C72 44 97 32 82 29 C76 28 82 48 65 61 Q59 65 60 70 C62 77 30 76 34 69 C37 65 57 69 53 66 C47 61 17 68 10 39" stroke="currentColor" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>глина</a>
+        <nav aria-label="Оборудование"><a class="link" href="#inside">Устройство</a><a class="link" href="#cycle">Цикл обжига</a></nav>
+        <a class="link back" href="index.html#firing"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>В мастерскую</a>
+      </header>
+      <div class="chamber"><img src="img/kiln/01-chamber.webp" width="1672" height="941" alt="Закрытая муфельная печь в мастерской" fetchpriority="high"></div>
+      <div class="intro wrap">
+        <p class="eyebrow">Новое оборудование</p>
+        <h1 id="title">Муфельная <em>печь</em></h1>
+        <p class="lead">Обжигом управляет программа. Мастер задаёт, как быстро нагревать печь, сколько держать температуру и когда начать охлаждение.</p>
+        <a class="pill pill--kiln" href="#inside">Заглянуть внутрь <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+
+    <section id="inside" class="light spread" aria-labelledby="inside-title">
+      <div class="annotated">
+        <img src="img/day/05-kiln.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Открытая камера. Внутри на полках стоит посуда, под дверцей — панель управления.">
+        <div class="pins" role="group" aria-label="Детали на фотографии">
+          <button type="button" class="pin" data-part="0" aria-pressed="true" aria-controls="insulation" aria-label="01. Теплоизоляция">01</button>
+          <button type="button" class="pin" data-part="1" aria-pressed="false" aria-controls="shelves" aria-label="02. Полки">02</button>
+          <button type="button" class="pin" data-part="2" aria-pressed="false" aria-controls="controller" aria-label="03. Контроллер">03</button>
+        </div>
+      </div>
+      <div class="details">
+        <h2 id="inside-title">Внутри <em>печи</em></h2>
+        <div class="parts" role="group" aria-labelledby="inside-title">
+          <button type="button" class="part" data-part="0" id="insulation" aria-pressed="true">
+            <span class="index">01</span>
+            <span><strong>Теплоизоляция</strong><span>Светлая облицовка стенок и дверцы удерживает тепло внутри камеры.</span></span>
+          </button>
+          <button type="button" class="part" data-part="1" id="shelves" aria-pressed="false">
+            <span class="index">02</span>
+            <span><strong>Полки</strong><span>Полки делят камеру на ярусы. На них помещаются и низкие пиалы, и высокие чайники.</span></span>
+          </button>
+          <button type="button" class="part" data-part="2" id="controller" aria-pressed="false">
+            <span class="index">03</span>
+            <span><strong>Контроллер</strong><span>На панели под дверцей мастер выбирает программу и следит за ходом обжига.</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="cycle" class="spread" aria-labelledby="cycle-title">
+      <div class="profile">
+        <h2 id="cycle-title">Цикл <em>обжига</em></h2>
+        <figure class="chart">
+          <span class="temperature">Температура</span>
+          <svg class="plot" viewBox="0 0 600 220" role="img" aria-label="Сначала температура повышается, некоторое время остаётся постоянной и постепенно снижается" aria-describedby="cycle-text">
+            <path class="grid" d="M8 16H592M8 76H592M8 136H592M180 16V196M326 16V196M460 16V196"/>
+            <path class="axes" d="M8 5V196H592"/>
+            <path class="ticks" d="M8 196v6m86-6v6m86-6v6m73-6v6m73-6v6m67-6v6m67-6v6m66-6v6m66-6v6M8 16H2M8 76H2M8 136H2"/>
+            <g class="curve selected" data-segment="0">
+              <path d="M8 183L53 177L180 16"/>
+              <path class="hit" d="M8 183L53 177L180 16"/>
+            </g>
+            <g class="curve" data-segment="1">
+              <path d="M180 16H326"/>
+              <path class="hit" d="M180 16H326"/>
+            </g>
+            <g class="curve" data-segment="2">
+              <path d="M326 16C390 16 378 178 592 184"/>
+              <path class="hit" d="M326 16C390 16 378 178 592 184"/>
+            </g>
+            <g class="dots">
+              <circle cx="8" cy="183" r="5"/>
+              <circle cx="180" cy="16" r="5"/>
+              <circle cx="326" cy="16" r="5"/>
+              <circle cx="592" cy="184" r="5"/>
+            </g>
+          </svg>
+          <figcaption><span>Условная кривая обжига</span><span>Время</span></figcaption>
+        </figure>
+        <div class="stages" role="group" aria-label="Этапы обжига">
+          <button type="button" aria-pressed="true" aria-controls="cycle-text">Нагрев</button>
+          <button type="button" aria-pressed="false" aria-controls="cycle-text">Выдержка</button>
+          <button type="button" aria-pressed="false" aria-controls="cycle-text">Охлаждение</button>
+        </div>
+        <div id="cycle-text" aria-live="polite" aria-atomic="true">
+          <p>Температура в камере растёт. Глина постепенно меняется под действием тепла.</p>
+          <p hidden>Печь поддерживает ровную температуру. Тепло успевает проникнуть в толщу глины.</p>
+          <p hidden>Нагрев заканчивается. Изделия медленно остывают вместе с печью.</p>
+        </div>
+      </div>
+      <img class="control" src="img/kiln/02-control.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Светящаяся кривая обжига на дисплее контроллера">
+    </section>
+
+    <section class="spread light result" aria-labelledby="result-title">
+      <img src="img/night/08-kiln.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Мастерица рассматривает расписную пиалу у открытой печи">
+      <div class="story">
+        <h2 id="result-title">После <em>обжига</em></h2>
+        <p>Когда печь остынет, мастер открывает дверцу. Теперь видно, как легла глазурь и каким получился цвет росписи.</p>
+        <a class="pill pill--kiln" href="index.html#forms">Формы учеников <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+    </section>
+
+    <img class="tea" src="img/night/05-tea.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Белый чайный сервиз с синей росписью на столе мастерской">
+  </main>
+  <footer class="wrap">
+    <a class="link back" href="index.html#firing"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>В мастерскую</a>
+    <small>Концепт мастерской · Оборудование визуализировано с ИИ</small>
+    <a class="link" href="index.html#booking">Записаться <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+  </footer>
+</body>
+</html>
