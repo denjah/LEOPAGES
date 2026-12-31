@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://denjah.github.io/LEOPAGES/apps/marshrut/">
+<meta name="theme-color" content="#15161a">
+<meta property="og:url" content="https://denjah.github.io/LEOPAGES/apps/marshrut/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Маршрут — согласование документов">
+<meta property="og:description" content="Путь одной заявки от черновика до архива. Интерактивная карта, сравнение версий и рабочее демо.">
+<meta property="og:image" content="https://denjah.github.io/LEOPAGES/apps/marshrut/cover.png">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="Маршрут. Согласование документов от черновика до архива.">
+<meta name="twitter:card" content="summary_large_image">
+<title>Маршрут — согласование документов</title>
+<meta name="description" content="Интерактивный кейс о том, как проходит согласование одной заявки. Очередь, сравнение версий, карта процессов и рабочее демо.">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="map.css"><link rel="stylesheet" href="case.css">
+</head><body>
+<div class="cover" id="top">
+<header class="mast wrap">
+<div id="sign"></div>
+<nav><a href="#screens">Экраны</a><a href="#decision">Версии</a><a href="#process">Карта процессов</a><button class="watch" data-film><span data-icon="play"></span> Видео</button></nav>
+<a href="app.html" class="btn lime">Открыть демо <span data-icon="up"></span></a>
+</header>
+<section class="hero wrap">
+ <div class="herotext">
+ <div class="micro"><b>YA–04</b><i></i>Веб-приложение</div>
+ <h1>Маршрут</h1>
+ <p>Согласование документов<br>от черновика до архива</p>
+ </div>
+ <svg class="flight" viewBox="0 0 760 444" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Линия маршрута складывается в бумажный самолёт" role="img">
+ <defs>
+ <pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff38"/></pattern>
+ <pattern id="stripe" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M1 0V6" stroke="#181a20" stroke-width="2"/></pattern>
+ <linearGradient id="tail"><stop stop-color="#bdb1ff" stop-opacity="0"/><stop stop-color="#bdb1ff" offset=".25"/><stop stop-color="#d5fc60" offset="1"/></linearGradient>
+ <path id="arc" d="M-65 306C129 550 381 221 221 206C78 193 142 563 429 257"/>
+ </defs>
+ <rect x="260" y="55" width="482" height="340" fill="url(#grid)"/>
+ <g stroke="#bdb1ff" stroke-width="1.1" opacity=".45">
+ <circle cx="486" cy="218" r="173" stroke-dasharray="3 7"/><path d="M732 61L312 218M505 405 720 24M725 23 281 331" opacity=".6" stroke-dasharray="6 6"/>
+ </g>
+ <g fill="#c6bdff">
+ <path d="M252 52Q254 92 294 94Q254 96 252 136Q250 96 210 94Q250 92 252 52"/>
+ <path d="M170 112Q171 131 190 132Q171 133 170 152Q169 133 150 132Q169 131 170 112"/>
+ </g>
+ <g stroke="#d7fe61" stroke-width="2"><path d="M652 258v44m-22-22h44m-37-15 30 30m-30 0 30-30M688 239v16m-8-8h16"/></g>
+ <g stroke="url(#tail)" stroke-linecap="round">
+ <use href="#arc" stroke-width="2.7" class="tail"/>
+ <use href="#arc" stroke-width="7" stroke-dasharray="1 1111" class="spark"/>
+ </g>
+ <g class="fold" stroke="#15161a" stroke-linejoin="round" stroke-width="3">
+ <path fill="#d5fc60" d="M287 160 684 42 566 342 472 264 393 311 387 211Z"/>
+ <path fill="#26262e" d="M387 211 684 42 433 232 393 311Z"/>
+ <path fill="#c6bbff" d="M393 311 433 232 472 264Z"/>
+ <path fill="url(#stripe)" stroke="none" d="M393 311 433 232 472 264Z"/>
+ <path fill="#dcff72" d="M433 232 684 42 566 342Z"/>
+ <path stroke-width="1.5" d="m485 238 103-70M487 248l59-39M340 161l115-34"/>
+ <path stroke="#e1ff80" fill="none" stroke-width="1.3" d="M388 212 680 45"/>
+ </g>
+ <g stroke="#dcd5ff" stroke-width="2.2" stroke-linecap="round"><path d="M373 339 323 380M412 334 380 359M319 212 278 193"/></g>
+ </svg>
+</section>
+<section class="work wrap" id="screens" aria-label="Галерея экранов приложения">
+<div class="deck"><div class="shotsNav"></div>
+<div class="switch"><button data-device="desktop" aria-pressed="true" aria-label="Компьютер"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M12 17v4M8 21h8"/></svg></button><button data-device="mobile" aria-pressed="false" aria-label="Телефон"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 19h4"/></svg></button></div></div>
+<div class="exhibit"><button class="heroShot" aria-label="Увеличить экран"><img id="shot" src="screens/queue.png" alt="Моя очередь"></button><div class="adjacent" aria-hidden="true"></div></div>
+<div class="framebar"><div class="controls"><button class="ico" data-gallery="-1" aria-label="Предыдущий экран"><span data-icon="left"></span></button><span id="num" class="mono">01 / 09</span><button class="ico" data-gallery="1" aria-label="Следующий экран"><span data-icon="right"></span></button></div><a id="openScreen" href="app.html">Открыть экран <span data-icon="up"></span></a></div>
+<button class="watch smallWatch" data-film><span data-icon="play"></span> Смотреть видео <span class="mono">00:22</span></button>
+</section>
+</div>
+<section class="story" id="decision">
+<div class="wrap storyGrid">
+ <div class="copy">
+ <div class="micro"><b>М–004</b><i></i>Заявка на закупку</div>
+ <h2>Одна заявка.<br>Две версии.</h2>
+ <div class="steps">
+ <button data-step="0"><b>01</b><span>Возврат<small>Согласующий просит указать количество пачек и срок поставки.</small></span></button>
+ <button data-step="1"><b>02</b><span>Проверка правок<small>Во второй версии видны оба уточнения. Нужно 12 пачек бумаги до 15 января.</small></span></button>
+ <button data-step="2"><b>03</b><span>Архив<small>Руководитель утвердил заявку. В архиве сохранены обе версии и история решений.</small></span></button>
+ </div><a class="btn" id="try" href="app.html?scene=compare">Проверить в демо <span data-icon="up"></span></a>
+ </div>
+ <div class="deviceStage">
+ <svg viewBox="0 0 740 810" class="swirl" fill="none" aria-hidden="true">
+ <g stroke="#292335" opacity=".7" stroke-width="1.5"><circle cx="367" cy="405" r="332" stroke-dasharray="4 10"/><path d="M71 178v34m-17-17h34m563 397v34m-17-17h34"/></g>
+ <path fill="#d5fc60" stroke="#191a1e" stroke-width="3" d="M566 29 588 101 657 63 627 134 705 146 638 185 691 242 615 229 613 311 566 247 515 311 518 228 438 239 491 183 427 140 503 133 478 63 545 102Z"/>
+ <path class="loop" stroke="#191a1e" stroke-width="3.3" d="M-20 742C209 722 183 495 67 550C-54 610 103 802 401 648S810 302 677 319C572 335 717 528 763 473"/>
+ </svg>
+ <div class="phone"><img id="mobileShot" src="screens/compare-m.png" alt="Мобильное сравнение редакций"></div>
+ </div>
+</div>
+</section>
+<section id="process" aria-label="Интерактивная карта процессов"></section>
+<section class="identity">
+<div class="wrap">
+ <div class="micro"><b>UI</b><i></i>Графика интерфейса</div>
+ <div class="illustrations"></div>
+ <div class="family"></div>
+</div>
+</section>
+<footer><div class="wrap"><div class="end"><h2>Пройти маршрут</h2><a href="app.html" class="btn lime">Открыть демо <span data-icon="up"></span></a></div>
+ <div class="credits"><p>Учебное веб-приложение с вымышленными данными. Документы хранятся в браузере.</p><a href="#top">Наверх ↑</a></div></div></footer>
+<dialog id="zoom"><button class="ico" aria-label="Закрыть" data-icon="close"></button><img alt="Экран крупно"></dialog>
+<dialog id="film" aria-label="Маршрут заявки"><button class="ico" aria-label="Закрыть видео" data-icon="close"></button><video controls playsinline muted preload="none" poster="cover.png" src="marshrut.mp4"></video></dialog>
+<script src="art.js"></script><script src="map.js"></script><script src="case.js"></script>
+</body></html>
